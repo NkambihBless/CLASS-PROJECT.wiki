@@ -1,0 +1,1 @@
+# This year 2025/2026 the department ofsoftware engineering at YIBS has put on their target in covering their project for the first semmester, second semester and start the third semester in other to ease their work in the level 2 when preparing forn the official HND EXAMS.
